@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,100:64B5F6&height=200&section=header&text=Salma%20Bencheikh%20Senhaji&fontSize=40&fontColor=ffffff&desc=D%C3%A9veloppeuse%20Full%20Stack%20%26%20IA&descSize=18&descAlignY=60" alt="Salma Bencheikh Senhaji" />
+<img width="100%" src="assets/banner.svg" alt="Salma Bencheikh Senhaji" />
 
 ### 🎓 Élève ingénieure en Informatique & IA à l'ENSA d'Oujda
 
@@ -121,5 +121,3 @@ Petites applications : quiz, to-do, lecteur de musique, etc.
 ## 🌍 Langues
 
 Arabe (langue maternelle) · Français (B2) · Anglais (B2)
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:64B5F6,100:0D47A1&height=100&section=footer" alt="" />

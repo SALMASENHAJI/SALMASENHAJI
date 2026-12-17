@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0D47A1"/><stop offset="1" stop-color="#1E88E5"/></linearGradient></defs>
+  <rect width="900" height="200" rx="16" fill="url(#g)"/>
+  <path d="M0 160 Q225 125 450 160 T900 150 V184 Q900 200 884 200 H16 Q0 200 0 184 Z" fill="#90CAF9" opacity="0.35"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#ffffff" text-anchor="middle">
+    <text x="450" y="90" font-size="40" font-weight="700">Salma Bencheikh Senhaji</text>
+    <text x="450" y="128" font-size="19">Développeuse Full Stack &amp; IA</text>
+  </g>
+</svg>
