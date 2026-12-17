@@ -105,6 +105,15 @@ Petites applications : quiz, to-do, lecteur de musique, etc.
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🏛️ Gestion des stagiaires, Agence Urbaine d'Oujda
+Plateforme web de suivi des stagiaires : affectations, présences, évaluations, attestations.
+`Laravel` `MySQL` `Chart.js` · Projet d'équipe · 🔒 Code privé
+
+</td>
+</tr>
 </table>
 
 ## 🛠️ Stack technique
