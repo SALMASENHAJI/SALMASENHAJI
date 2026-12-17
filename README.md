@@ -94,7 +94,7 @@ Application mobile facilitant le don de sang.
 
 ### 🐾 [AnimalTrace](https://github.com/SALMASENHAJI/AnimalTrace)
 Plateforme sociale pour les amoureux des animaux.
-`Symfony 6` `Bootstrap 5`
+`Symfony 7` `Bootstrap 5`
 
 </td>
 <td width="50%" valign="top">
